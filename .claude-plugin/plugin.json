@@ -1,0 +1,15 @@
+{
+  "name": "kuli",
+  "displayName": "Kuli",
+  "version": "0.1.6",
+  "description": "Creator research, scouts, lists, campaigns and outreach for connected Kuli teams.",
+  "author": {
+    "name": "Kuli",
+    "url": "https://kuli.one/"
+  },
+  "homepage": "https://kuli.one/",
+  "privacyPolicyUrl": "https://kuli.one/privacy-policy/",
+  "repository": "https://github.com/kuliai/kuli-claude-plugin",
+  "license": "LicenseRef-Kuli-Proprietary",
+  "keywords": ["influencer marketing", "creators", "campaigns", "outreach", "brand safety"]
+}
