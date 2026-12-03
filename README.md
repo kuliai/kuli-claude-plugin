@@ -6,7 +6,7 @@ This plugin connects Claude to your Kuli account. From a Claude conversation you
 
 ## What's included
 
-- **The Kuli connector** (`https://mcp.kuli.one/mcp/`): the Kuli tools, scoped to your Kuli company and permissions, and the interactive Kuli views shown inside Claude on supported clients.
+- **The Kuli connector** (`https://mcp.kuli.one/mcp`): the Kuli tools, scoped to your Kuli company and permissions, and the interactive Kuli views shown inside Claude on supported clients.
 - **The `kuli` skill**: tells Claude which Kuli guide to load (setup, creator discovery, lists, campaigns, outreach, Scouts or brand safety) before it acts.
 
 ## Before you start
@@ -28,7 +28,7 @@ This plugin connects Claude to your Kuli account. From a Claude conversation you
 If Kuli isn't available in your Directory, add it manually:
 
 1. Open **Customize → Connectors**, then **+ Add → Add custom connector**. For a managed workspace, an owner first adds it in **Organization settings → Connectors → Add → Custom → Web**.
-2. Name it **Kuli** and paste `https://mcp.kuli.one/mcp/` as the server URL.
+2. Name it **Kuli** and paste `https://mcp.kuli.one/mcp` as the server URL.
 3. Choose **Sign in now** with OAuth and **Register automatically** for the OAuth client.
 4. Finish adding the connector, click **Connect** and complete the Kuli sign-in.
 

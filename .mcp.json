@@ -2,7 +2,7 @@
   "mcpServers": {
     "kuli": {
       "type": "http",
-      "url": "https://mcp.kuli.one/mcp/"
+      "url": "https://mcp.kuli.one/mcp"
     }
   }
 }
