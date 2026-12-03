@@ -1,13 +1,14 @@
 {
   "name": "kuli",
   "displayName": "Kuli",
-  "version": "0.1.6",
+  "version": "0.1.7",
   "description": "Creator research, scouts, lists, campaigns and outreach for connected Kuli teams.",
   "author": {
     "name": "Kuli",
     "url": "https://kuli.one/"
   },
   "homepage": "https://kuli.one/",
+  "icon": "./.claude-plugin/icon.png",
   "privacyPolicyUrl": "https://kuli.one/privacy-policy/",
   "repository": "https://github.com/kuliai/kuli-claude-plugin",
   "license": "LicenseRef-Kuli-Proprietary",
