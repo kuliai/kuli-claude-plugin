@@ -45,7 +45,7 @@ Open the **+** menu in the message box, choose **Connectors** and make sure **Ku
 - "Show the creators my Scout found this week."
 - "Draft an outreach email to the creators in my shortlist."
 
-## What Kuli can do in Claude
+## Supported workflows
 
 | Area | What you can do |
 |---|---|
@@ -60,9 +60,22 @@ Good to know:
 
 - **Long requests keep running.** Creator research and video analysis can take several minutes. Kuli keeps working if Claude stops waiting, and Claude can check the result later in the same conversation.
 - **Kuli asks before guessing.** If a request is ambiguous, Kuli asks a clarifying question; answer it in the conversation.
-- **Scouts start real research.** Creating or running a Scout launches a real research run in your Kuli account.
-- **Emails need your approval.** Outreach emails are only sent after you approve the exact message and recipient.
-- **No payments.** The plugin does not process payments or pay creators.
+
+### What Kuli’s tools can do
+
+Some tools only read your workspace. Depending on your permissions, other tools can take these actions:
+
+- **Send outreach.** Kuli can send emails to creators individually or in batches. You must approve the exact message and recipient for each email before Kuli sends it.
+- **Remove or cancel.** Kuli can remove creators from lists, cancel spreadsheet imports and running Kuli requests, and archive or discard outreach conversations. You cannot restore a discarded conversation.
+- **Change workspace data.** Kuli can create and update lists, campaigns, outreach campaigns, drafts and Scouts. It can change recipients, outreach language and review decisions, and pause, resume or archive campaigns. Creating or running a Scout starts a creator search.
+- **Invite users.** Only authorized Kuli administrators can send workspace invitations and assign a viewer, member or admin role.
+- **Change a connected Shopify store.** With your approval, Kuli can create, activate or expire discount codes and gift codes in the store.
+
+Kuli has no payment tools and cannot pay creators.
+
+### Outreach opt-out
+
+Creators can use the **Unsubscribe** link in outreach campaign emails. When Kuli records an unsubscribe or a bounce, it blocks further outreach emails to that address from the same workspace.
 
 ## Your data
 
