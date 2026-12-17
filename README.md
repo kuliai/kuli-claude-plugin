@@ -70,6 +70,14 @@ Good to know:
 - Requests you send to Kuli and the results it returns are processed under the [Kuli privacy policy](https://kuli.one/privacy-policy/).
 - Every action Claude takes in Kuli is recorded with your account and visible to Kuli.
 
+### Creator contact information
+
+Kuli can return creator email addresses in Claude. Kuli collects these addresses from public social media bios, business contact fields, pages linked from profiles and public websites.
+
+When creators or their representatives publish an address for professional inquiries, Kuli relies on legitimate interests under Article 6(1)(f) of the GDPR to collect, store and share it with brands and agencies so they can propose partnerships relevant to the creator’s work.
+
+If you’re a creator, you can object to this use or request removal of your contact details at any time. Use the [creator opt-out form](https://kuli.one/creator-privacy/opt-out/) or email [privacy@kuli.one](mailto:privacy@kuli.one).
+
 ## Disconnect
 
 In Claude, open **Customize → Connectors**, select Kuli and disconnect or remove it. To also revoke the access on Kuli's side, contact [Kuli support](https://kuli.one/contact/).
