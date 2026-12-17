@@ -45,7 +45,7 @@ Open the **+** menu in the message box, choose **Connectors** and make sure **Ku
 - "Show the creators my Scout found this week."
 - "Draft an outreach email to the creators in my shortlist."
 
-## What Kuli can do in Claude
+## Supported workflows
 
 | Area | What you can do |
 |---|---|
@@ -60,15 +60,30 @@ Good to know:
 
 - **Long requests keep running.** Creator research and video analysis can take several minutes. Kuli keeps working if Claude stops waiting, and Claude can check the result later in the same conversation.
 - **Kuli asks before guessing.** If a request is ambiguous, Kuli asks a clarifying question; answer it in the conversation.
-- **Scouts start real research.** Creating or running a Scout launches a real research run in your Kuli account.
-- **Emails need your approval.** Outreach emails are only sent after you approve the exact message and recipient.
-- **No payments.** The plugin does not process payments or pay creators.
+
+**Outreach opt-out.** Kuli sends an outreach email only after a user approves the exact message and recipient. Every email includes an unsubscribe link. When a creator unsubscribes or their address bounces, Kuli marks them opted out and blocks any further email to that address from that workspace.
+
+**What Kuli's tools can do.** Most tools only read your Kuli workspace. Some change it:
+
+- **Send:** outreach emails to creators, only after you approve the exact message and recipient.
+- **Remove or cancel:** remove creators from lists, cancel spreadsheet imports and running Kuli requests, archive or discard outreach conversations (discarded ones cannot be restored).
+- **Change data:** create and update lists, campaigns, outreach campaigns, drafts, recipients and language, Scouts and review decisions; pause, resume or archive campaigns. Creating or running a Scout starts a creator search.
+- **Outside Kuli:** when a Shopify store is connected, Kuli can create, activate or expire discount codes and gifts in it at your request.
+- **Pay:** nothing. Kuli has no payment tools.
 
 ## Your data
 
 - Claude only reaches the data of the Kuli company you signed in with, within your user permissions. It cannot access other Kuli customers.
 - Requests you send to Kuli and the results it returns are processed under the [Kuli privacy policy](https://kuli.one/privacy-policy/).
 - Every action Claude takes in Kuli is recorded with your account and visible to Kuli.
+
+### Creator contact information
+
+Kuli can return creator email addresses in Claude. Kuli collects these addresses from public social media bios, business contact fields, pages linked from profiles and public websites.
+
+When creators or their representatives publish an address for professional inquiries, Kuli relies on legitimate interests under Article 6(1)(f) of the GDPR to collect, store and share it with brands and agencies so they can propose partnerships relevant to the creator’s work.
+
+If you’re a creator, you can object to this use or request removal of your contact details at any time. Use the [creator opt-out form](https://kuli.one/creator-privacy/opt-out/) or email [privacy@kuli.one](mailto:privacy@kuli.one).
 
 ## Disconnect
 
